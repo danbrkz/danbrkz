@@ -10,12 +10,12 @@ sistema, interface e publicação, para entregar um produto pronto pra usar.
 
 ### 🚀 Rodando hoje
 
-<a href="https://danbrkz.ink/#projetos"><img src="assets/aura.svg" width="100%" alt="Sistema Aura Lounge: gestão de casa noturna com pedidos por pulseira, caixa, estoque, relatórios e usuários"></a>
+<a href="https://danbrkz.ink/#projetos"><img src="assets/gestao-bares-v2.svg" width="100%" alt="Gestão Bares/Lounges: sistema para bares, lounges e casas noturnas com pedidos por pulseira, caixa, estoque e relatórios"></a>
 
-<a href="https://auralounge.com.br"><img src="assets/cardapio.svg" width="49%" alt="Cardápio digital: aberto pelo celular e editado direto no sistema"></a>
-<a href="https://danbrkz.ink/treino"><img src="assets/treine.svg" width="49%" alt="Treinê: gestor de treinos com cargas, descanso entre séries e ranking entre amigos"></a>
+<a href="https://auralounge.com.br"><img src="assets/cardapio-v2.svg" width="49%" alt="Cardápio digital: aberto pelo celular e editado direto no sistema"></a>
+<a href="https://danbrkz.ink/treino"><img src="assets/treine-v2.svg" width="49%" alt="Treinê: gestor de treinos com cargas, descanso entre séries e ranking entre amigos"></a>
 
-<a href="https://danbrkz.ink/criatorio/"><img src="assets/gestao-dhb.svg" width="100%" alt="Gestão DHB: painel para criadores de aves com plantel, genealogia, reprodução, anilhas, vitrine e calculadora de mutações"></a>
+<a href="https://danbrkz.ink/criatorio/"><img src="assets/gestao-dhb-v2.svg" width="100%" alt="Gestão DHB: painel para criadores de aves com plantel, genealogia, reprodução, anilhas, vitrine e calculadora de mutações"></a>
 
 ### 🛠️ Tecnologias
 
