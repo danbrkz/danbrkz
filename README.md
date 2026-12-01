@@ -10,7 +10,7 @@ sistema, interface e publicação, para entregar um produto pronto pra usar.
 
 ### 🚀 Rodando hoje
 
-<a href="https://danbrkz.ink/#projetos"><img src="assets/gestao-bares-v4-2x-nevoa.webp" width="100%" alt="Gestão Bares/Lounges: sistema para bares, lounges e casas noturnas com pedidos por pulseira, caixa, estoque e relatórios"></a>
+<a href="https://danbrkz.ink/#projetos"><img src="assets/gestao-bares-v4-2x-nevoa-30fps.webp" width="100%" alt="Gestão Bares/Lounges: sistema para bares, lounges e casas noturnas com pedidos por pulseira, caixa, estoque e relatórios"></a>
 
 <a href="https://auralounge.com.br"><img src="assets/cardapio-v4-2x-nevoa.webp" width="49%" alt="Cardápio digital: aberto pelo celular e editado direto no sistema"></a>
 <a href="https://danbrkz.ink/treino"><img src="assets/treine-v4-2x-nevoa.webp" width="49%" alt="Treinê: gestor de treinos com cargas, descanso entre séries e ranking entre amigos"></a>
